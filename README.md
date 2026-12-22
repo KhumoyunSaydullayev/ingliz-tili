@@ -17,4 +17,4 @@ Ovoz brauzerning `speechSynthesis` imkoniyati orqali (Chrome/Edge tavsiya etilad
 .\deploy.ps1 "Nima özgargani"
 ```
 
-© 2026 Humoyun Saydullayev
+© 2026 Khumoyun Saydullayev
