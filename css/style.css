@@ -4,82 +4,88 @@
    krem fon, kök va sariq rang, Bricolage Grotesque sarlavhalar.
    ===================================================================== */
 :root {
-    --bg: #f6f3ec;
-    --bg-soft: #efeadf;
-    --header-bg: rgba(246, 243, 236, .88);
+    --bg: #fcfdfe;
+    --bg-soft: #f1f5fb;
+    --header-bg: rgba(252, 253, 254, .9);
     --card: #ffffff;
-    --surface-2: #fbf9f4;
-    --border: #e4ddcf;
-    --border-subtle: #ece6da;
-    --line-strong: #d3cab8;
-    --text: #17202d;
-    --muted: #667185;
-    --subtle: #8a8f9c;
-    --primary: #2d5ea8;
-    --primary-hover: #1f4a8a;
-    --primary-light: #e3ecf8;
-    --primary-border: #bcd0ee;
+    --surface-2: #f6f9fd;
+    --border: #dce4ef;
+    --border-subtle: #e7edf5;
+    --line-strong: #c4d0e2;
+    --text: #182440;
+    --muted: #64718d;
+    --subtle: #8792ab;
+    --primary: #2346b0;
+    --primary-hover: #193585;
+    --primary-light: #e7edfa;
+    --primary-border: #bccbef;
     --on-primary: #ffffff;
-    --accent: #ffc933;
-    --accent-soft: #fff3cc;
-    --accent-text: #7a5300;
-    --success: #17895c;
-    --success-light: #dff3ea;
-    --warning: #b7791f;
-    --warning-light: #fdf0d5;
-    --danger: #c9383f;
-    --danger-light: #fbe4e4;
-    --radius-sm: 9px;
-    --radius-md: 12px;
-    --radius-lg: 14px;
-    --shadow-sm: 0 1px 2px rgba(23, 32, 45, .06);
-    --shadow-md: 0 1px 2px rgba(23, 32, 45, .05), 0 8px 24px -12px rgba(23, 32, 45, .18);
-    --shadow-lg: 0 2px 6px rgba(23, 32, 45, .06), 0 24px 48px -20px rgba(23, 32, 45, .28);
-    --ring: 0 0 0 3px rgba(45, 94, 168, .25);
-    --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+    --accent: #ff9fc8;
+    --accent-soft: #ffe6f1;
+    --accent-text: #a3195b;
+    --success: #148a5b;
+    --success-light: #e0f3ea;
+    --warning: #b26b00;
+    --warning-light: #fdf1d8;
+    --danger: #d42a3c;
+    --danger-light: #fce8ea;
+    --redpen: #d42a3c;
+    --grid: rgba(59, 104, 178, .085);
+    --margin-line: rgba(212, 42, 60, .5);
+    --radius-sm: 8px;
+    --radius-md: 10px;
+    --radius-lg: 8px;
+    --shadow-sm: 0 1px 0 rgba(24, 36, 64, .05);
+    --shadow-md: 0 1px 0 rgba(24, 36, 64, .04), 0 10px 28px -18px rgba(24, 36, 64, .28);
+    --shadow-lg: 0 2px 0 rgba(24, 36, 64, .05), 0 26px 50px -24px rgba(24, 36, 64, .38);
+    --ring: 0 0 0 3px rgba(35, 70, 176, .28);
+    --font: "Geologica", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --display: "Geologica", system-ui, sans-serif;
+    --hand: "Caveat", "Segoe Print", cursive;
     --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
-    --lv-a1: #17895c;
-    --lv-a2: #2d5ea8;
-    --lv-b1: #6d4bc2;
+    --lv-a1: #148a5b;
+    --lv-a2: #2346b0;
+    --lv-b1: #7a3fc4;
     color-scheme: light;
 }
 [data-theme="dark"] {
-    --bg: #0c111b;
-    --bg-soft: #111827;
-    --header-bg: rgba(12, 17, 27, .88);
-    --card: #131b29;
-    --surface-2: #162032;
-    --border: #222e42;
-    --border-subtle: #1b2537;
-    --line-strong: #2e3c55;
-    --text: #e8edf5;
-    --muted: #8b97ab;
-    --subtle: #6c778b;
-    --primary: #6b9cf0;
-    --primary-hover: #9cbdf6;
-    --primary-light: #1a2944;
-    --primary-border: #2c4470;
-    --on-primary: #0c111b;
-    --accent: #ffcf4d;
-    --accent-soft: #2e2716;
-    --accent-text: #ffcf4d;
-    --success: #3ccf91;
-    --success-light: #12302a;
-    --warning: #f2b84b;
-    --warning-light: #33281a;
-    --danger: #ff6b6b;
-    --danger-light: #3a1c22;
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
-    --shadow-md: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px -14px rgba(0, 0, 0, .6);
-    --shadow-lg: 0 2px 6px rgba(0, 0, 0, .3), 0 24px 48px -20px rgba(0, 0, 0, .7);
-    --ring: 0 0 0 3px rgba(107, 156, 240, .3);
-    --lv-a1: #3ccf91;
-    --lv-a2: #6b9cf0;
-    --lv-b1: #a78bfa;
+    --bg: #17231e;
+    --bg-soft: #1d2b25;
+    --header-bg: rgba(23, 35, 30, .9);
+    --card: #1f2f28;
+    --surface-2: #233530;
+    --border: #2e4038;
+    --border-subtle: #283a32;
+    --line-strong: #3d5248;
+    --text: #edf1ea;
+    --muted: #93a598;
+    --subtle: #75897c;
+    --primary: #93b7ff;
+    --primary-hover: #bdd1ff;
+    --primary-light: #253a40;
+    --primary-border: #3a5566;
+    --on-primary: #17231e;
+    --accent: #ffadd2;
+    --accent-soft: #3d2a33;
+    --accent-text: #ffadd2;
+    --success: #72dca6;
+    --success-light: #1e3d30;
+    --warning: #f5c062;
+    --warning-light: #3a3423;
+    --danger: #ff8b8b;
+    --danger-light: #3e2a2a;
+    --redpen: #ff9a9a;
+    --grid: rgba(225, 236, 226, .045);
+    --margin-line: rgba(255, 154, 154, .35);
+    --shadow-sm: 0 1px 0 rgba(0, 0, 0, .2);
+    --shadow-md: 0 1px 0 rgba(0, 0, 0, .2), 0 12px 30px -16px rgba(0, 0, 0, .55);
+    --shadow-lg: 0 2px 0 rgba(0, 0, 0, .2), 0 26px 50px -22px rgba(0, 0, 0, .65);
+    --ring: 0 0 0 3px rgba(147, 183, 255, .3);
+    --lv-a1: #72dca6;
+    --lv-a2: #93b7ff;
+    --lv-b1: #c9a7ff;
     color-scheme: dark;
 }
-
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
@@ -328,9 +334,9 @@ mark, .hl { background: var(--accent-soft); color: var(--accent-text); padding: 
     border-radius: 12px; padding: 13px 18px 13px 16px; margin: 16px 0; border: 1px solid var(--border);
     background: var(--surface-2); border-left: 4px solid var(--accent);
 }
-.tip::before { content: "💡 Maslahat"; display: block; font-weight: 700; margin-bottom: 4px; font-size: .9rem; }
+.tip::before { content: "Maslahat"; display: block; font-weight: 700; margin-bottom: 4px; font-size: .9rem; }
 .warn { border-left-color: var(--danger); }
-.warn::before { content: "⚠️ Köp uçraydigan xato"; display: block; font-weight: 700; margin-bottom: 4px; font-size: .9rem; }
+.warn::before { content: "Köp uçraydigan xato"; display: block; font-weight: 700; margin-bottom: 4px; font-size: .9rem; }
 .bad { color: var(--danger); text-decoration: line-through; text-decoration-thickness: 1px; }
 .good { color: var(--success); font-weight: 600; }
 .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: 12px; }
@@ -398,7 +404,7 @@ table.gt tr:last-child td { border-bottom: 0; }
     min-height: 48px; padding: 8px; border: 2px dashed var(--line-strong); border-radius: 12px;
     display: flex; flex-wrap: wrap; gap: 6px; align-items: center; background: var(--surface-2);
 }
-.order-target:empty::before { content: "Sözlarni bosing →  bu yerga tuşadi"; color: var(--subtle); font-size: .88rem; padding: 0 6px; }
+.order-target:empty::before { content: "Sözlarni bosing, ular şu yerga tuşadi"; color: var(--subtle); font-size: .88rem; padding: 0 6px; }
 .order-pool { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .chip {
     padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border); background: var(--card);
@@ -586,3 +592,98 @@ select.sel, .sel {
     .score-panel .bar { min-width: 40px; }
     .score-panel .sp-sub { display: none; }
 }
+
+
+/* =====================================================================
+   KATAK DAFTAR — imzo elementlari (2026-12-22)
+   Katakli qoğoz, qizil hoşiya çiziği, qizil ruçkadagi qöl yozuvi,
+   pushti marker. Qolgan hamma narsa sokin.
+   ===================================================================== */
+body {
+    font-weight: 380; font-size: 16.5px;
+    background-color: var(--bg);
+    background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    background-position: -1px -1px;
+}
+b, strong { font-weight: 650; }
+h1, h2, h3, h4, .display { letter-spacing: -.03em; font-weight: 750; }
+h1 { font-weight: 800; }
+::selection { background: var(--accent); color: #182440; }
+.hand { font-family: var(--hand); font-weight: 650; letter-spacing: 0; }
+.site-header { background: var(--header-bg); }
+.brand-mark { background: var(--primary); color: #fff; border-radius: 50%; font-family: var(--hand); font-size: 20px; font-weight: 700; }
+[data-theme="dark"] .brand-mark { color: var(--bg); }
+.streak-chip { background: var(--accent); color: #182440; }
+
+/* Kiçik sarlavhalar — qizil ruçkada yozilgan eslatma */
+.eyebrow {
+    display: block; background: none; padding: 0; border-radius: 0;
+    font-family: var(--hand); font-size: 25px; line-height: 1; font-weight: 700;
+    text-transform: none; letter-spacing: 0; color: var(--redpen);
+    transform: rotate(-1.5deg); transform-origin: left center; margin-bottom: 4px;
+}
+.side-group, .ex-kind, .result-kind, .footer-title, .footer-links-list .ft-group { text-transform: none; letter-spacing: 0; }
+.side-group { font-size: .82rem; }
+.ex-kind { font-size: .86rem; }
+.footer-title { font-size: .95rem; }
+
+/* Sahifa sarlavhasi — hoşiya çiziği bilan */
+.page-head { position: relative; padding-left: 22px; border-left: 1.5px solid var(--margin-line); }
+
+/* Kartalar: sokin, yengil soya */
+.card { border-radius: 6px; box-shadow: var(--shadow-sm); }
+a.card:hover { box-shadow: var(--shadow-md); }
+.level-card:hover { transform: none; }
+.level-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; border-radius: 6px 6px 0 0; background: var(--lv-a1); }
+.level-card:has(.lv-A2)::before { background: var(--lv-a2); }
+.level-card:has(.lv-B1)::before { background: var(--lv-b1); }
+.level-tag { border-radius: 50%; min-width: 40px; height: 40px; font-size: .9rem; }
+
+.tile-ico { background: none; border: 1.5px solid var(--line-strong); border-radius: 50%; color: var(--primary); }
+.tile-ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.tile:hover .tile-ico { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-text); }
+
+/* ---------- Boş sahifa ---------- */
+.hero {
+    background: transparent; border: 0; box-shadow: none; border-radius: 0; overflow: visible;
+    padding: 30px 0 34px 28px; border-left: 1.5px solid var(--margin-line);
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 48px;
+}
+.hero::before { display: none; }
+.hero h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: .98; letter-spacing: -.05em; max-width: 12ch; text-wrap: balance; }
+.hero p { font-size: 1.12rem; color: var(--muted); }
+.hero-stats { position: relative; gap: 0; background: var(--card); border: 1px solid var(--border); border-radius: 6px; box-shadow: var(--shadow-md); transform: rotate(1deg); padding: 6px; }
+.hero-stats .stat { background: transparent; border: 0; border-radius: 0; padding: 16px 18px; }
+.hero-stats .stat:nth-child(odd) { border-left: 1px dashed var(--border); }
+.hero-stats .stat:nth-child(n+4) { border-top: 1px dashed var(--border); }
+.hero-stats .stat b { font-size: 2.3rem; font-weight: 800; letter-spacing: -.045em; }
+.stat-streak b { background: linear-gradient(100deg, transparent 2%, var(--accent) 4% 94%, transparent 97%); background-size: 100% 46%; background-repeat: no-repeat; background-position: 0 82%; display: table !important; padding: 0 6px; margin-left: -6px; }
+[data-theme="dark"] .stat-streak b { background-image: linear-gradient(100deg, transparent 2%, rgba(255, 173, 210, .35) 4% 94%, transparent 97%); }
+.hero .hero-note {
+    position: absolute; top: -46px; right: 6px; margin: 0; font-size: 26px; line-height: 1;
+    color: var(--redpen); transform: rotate(-4deg); white-space: nowrap; max-width: none !important;
+}
+@media (max-width: 820px) {
+    .hero { grid-template-columns: minmax(0, 1fr); padding: 8px 0 24px 16px; gap: 60px; }
+    .hero-stats { transform: none; }
+}
+@media (max-width: 560px) {
+    .page-head, .hero { padding-left: 12px; }
+    .hero .hero-note { font-size: 23px; right: 0; }
+}
+
+/* Dars sarlavhasi */
+.lesson-head::before { height: 3px; background: var(--accent); }
+.tip, .warn { border-radius: 4px 10px 10px 4px; }
+.tip::before, .warn::before { font-family: var(--hand); font-size: 23px; line-height: 1.05; font-weight: 700; }
+.tip::before { color: var(--primary); }
+.warn::before { color: var(--redpen); }
+.fc-face { border-radius: 8px; }
+.fc-face::before { height: 3px; border-radius: 8px 8px 0 0; }
+.fc-word { font-weight: 800; letter-spacing: -.035em; }
+.btn { border-radius: 10px; font-weight: 650; }
+.btn-primary { box-shadow: 0 2px 0 var(--primary-hover); }
+.btn-primary:active { box-shadow: none; transform: translateY(2px); }

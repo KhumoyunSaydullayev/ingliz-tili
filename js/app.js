@@ -393,20 +393,20 @@
         var st = lessonStats(), nx = nextLesson();
         var due = dueCount();
         var html = '<section class="hero"><div>' +
-            '<span class="eyebrow">Şaxsiy öquv yöli · A1 → B1</span>' +
-            '<h1>Ingliz tilini <em>har kuni</em> bir qadamdan</h1>' +
+            '<h1>Ingliz tilini har kuni bir qadamdan</h1>' +
             '<p>Grammatika darslari özbekça izohlar bilan, mavzuli luğat va kartalar, talaffuz maşqlari hamda kundalik iboralar. Har bir darsda tanlaş, töldiriş, gap tuziş va tinglaş maşqlari bor.</p>' +
             '<div class="btn-row">' +
-            (nx ? '<a class="btn btn-primary" href="#/dars/' + nx.id + '">▶ Davom etiş: ' + esc(nx.t) + '</a>' : '<a class="btn btn-primary" href="#/darslar">🎉 Barça darslar tugadi — takrorlaş</a>') +
-            '<a class="btn btn-accent" href="#/kartalar">🃏 Kartalar' + (due ? ' (' + due + ')' : '') + '</a></div></div>' +
+            (nx ? '<a class="btn btn-primary" href="#/dars/' + nx.id + '">Davom etiş: ' + esc(nx.t) + '</a>' : '<a class="btn btn-primary" href="#/darslar">Barça darslar tugadi, takrorlaş</a>') +
+            '<a class="btn btn-accent" href="#/kartalar">Kartalar' + (due ? ' (' + due + ')' : '') + '</a></div></div>' +
             '<div class="hero-stats">' +
+            '<p class="hero-note hand" aria-hidden="true">kiçik qadam, lekin har kuni!</p>' +
             '<div class="stat"><b>' + st.done + '/' + st.total + '</b><span>dars tugallangan</span></div>' +
             '<div class="stat"><b>' + learnedCount() + '</b><span>söz örganilgan (jami ' + ALL_WORDS.length + ')</span></div>' +
             '<div class="stat"><b>' + due + '</b><span>karta bugun takrorlaşga</span></div>' +
-            '<div class="stat"><b>🔥 ' + streak() + '</b><span>kun ketma-ket</span></div>' +
+            '<div class="stat stat-streak"><b>' + streak() + '</b><span>kun ketma-ket</span></div>' +
             '</div></section>';
 
-        html += '<div class="section-title"><h2>Darajalar</h2><a href="#/darslar">Barça darslar →</a></div><div class="grid grid-3">';
+        html += '<div class="section-title"><h2>Darajalar</h2><a href="#/darslar">Barça darslar</a></div><div class="grid grid-3">';
         ['A1', 'A2', 'B1'].forEach(function (lv) {
             var s = lessonStats(lv);
             html += '<a class="card level-card" href="#/darslar#' + lv + '"><span class="level-tag lv-' + lv + '">' + lv + '</span>' +
@@ -416,12 +416,12 @@
         html += '</div>';
 
         html += '<div class="section-title"><h2>Nimani maşq qilamiz?</h2></div><div class="grid grid-2">' +
-            tile('#/lugat', '🗂️', 'Mavzuli luğat', VOCAB.length + ' mavzu, ' + ALL_WORDS.length + ' söz: tarjima, misol va tinglaş.') +
-            tile('#/kartalar', '🃏', 'Kartalar', 'Oraliqli takrorlaş: unutayotgan sözingiz özi qaytib keladi.') +
-            tile('#/iboralar', '💬', 'Kundalik iboralar', PHRASES.length + " vaziyat: kafe, yöl söraş, şifokor, iş suhbati…") +
-            tile('#/talaffuz', '🔊', 'Talaffuz', "Özbek tilida yöq tovuşlar: th, w, qisqa va çözik unlilar, urğu.") +
-            tile('#/natijalar', '📈', 'Natijalar', 'Har bir dars balli, örganilgan sözlar va kunlik faollik.') +
-            tile('#/darslar', '📘', 'Grammatika', LESSONS.length + ' dars: to be dan reported speech gaça.') +
+            tile('#/lugat', '<svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z"/><path d="M7 8h1.5M15.5 8H17M7 11.5h1.5M15.5 11.5H17"/></svg>', 'Mavzuli luğat', VOCAB.length + ' mavzu, ' + ALL_WORDS.length + ' söz: tarjima, misol va tinglaş.') +
+            tile('#/kartalar', '<svg viewBox="0 0 24 24"><rect x="6.5" y="3.5" width="12" height="16" rx="2" transform="rotate(8 12.5 11.5)"/><rect x="4" y="5" width="12" height="16" rx="2"/></svg>', 'Kartalar', 'Oraliqli takrorlaş: unutayotgan sözingiz özi qaytib keladi.') +
+            tile('#/iboralar', '<svg viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4H6.5A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 9h7M8.5 12h4.5"/></svg>', 'Kundalik iboralar', PHRASES.length + " vaziyat: kafe, yöl söraş, şifokor, iş suhbati…") +
+            tile('#/talaffuz', '<svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>', 'Talaffuz', "Özbek tilida yöq tovuşlar: th, w, qisqa va çözik unlilar, urğu.") +
+            tile('#/natijalar', '<svg viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M7.5 15l3.5-4 3 2.5L19 8"/></svg>', 'Natijalar', 'Har bir dars balli, örganilgan sözlar va kunlik faollik.') +
+            tile('#/darslar', '<svg viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7.5h6"/></svg>', 'Grammatika', LESSONS.length + ' dars: to be dan reported speech gaça.') +
             '</div>';
         app.innerHTML = html;
         return '';
@@ -472,8 +472,8 @@
             }).join('') + '</div>';
         }
         body += '<div class="practice-head"><h2>Maşqlar</h2><span class="muted small">' + l.q.length + ' ta topşiriq · birinçi javob hisoblanadi</span></div><div id="exHost"></div>';
-        body += '<nav class="lesson-nav">' + (prev ? '<a class="btn" href="#/dars/' + prev.id + '">← ' + esc(prev.t) + '</a>' : '<span></span>') +
-            (next ? '<a class="btn btn-primary" href="#/dars/' + next.id + '">' + esc(next.t) + ' →</a>' : '<a class="btn btn-primary" href="#/natijalar">Natijalarni köriş →</a>') + '</nav></article>';
+        body += '<nav class="lesson-nav">' + (prev ? '<a class="btn" href="#/dars/' + prev.id + '">' + esc(prev.t) + '</a>' : '<span></span>') +
+            (next ? '<a class="btn btn-primary" href="#/dars/' + next.id + '">' + esc(next.t) + '</a>' : '<a class="btn btn-primary" href="#/natijalar">Natijalarni köriş</a>') + '</nav></article>';
 
         app.innerHTML = '<div class="lesson-layout">' + side + body + '</div>';
         // Jadvallarni gorizontal aylantiriladigan qiliş
